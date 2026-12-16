@@ -1,0 +1,9 @@
+{
+  "bairro": "Vila das Palmeiras",
+  "itens": [
+    { "tipo": "pedido", "categoria": "ferramenta", "descricao": "furadeira por uma tarde", "nome": "Dona Cida", "quadra": "Q3", "urgencia": 3 },
+    { "tipo": "oferta", "categoria": "ferramenta", "descricao": "furadeira e escada emprestáveis", "nome": "Seu Jorge", "quadra": "Q4", "urgencia": 1 },
+    { "tipo": "pedido", "categoria": "carona", "descricao": "carona ao posto de saúde na quinta", "nome": "Dona Cida", "quadra": "Q3", "urgencia": 5 },
+    { "tipo": "oferta", "categoria": "carona", "descricao": "saio de carro às 8h todo dia", "nome": "Rafa", "quadra": "Q3", "urgencia": 1 }
+  ]
+}
